@@ -1,0 +1,36 @@
+attendance.db
+
+# Virtual environments
+.venv/
+
+# Byte-compiled files
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+logs/
+
+# IDE files
+.vscode/
+# OS files
+.DS_Store
+Thumbs.db
+
+# bkup files
+*.bak
+*.backup
+bk/
+bk/*
+
+# Temporary files
+*.tmp
+temp/
+
+# build files
+build/
+dist/
+*.egg-info/
+
+# app.spec
+app.spec
